@@ -23,6 +23,7 @@ const projects = [
     github: 'https://github.com/Amankr0075/GroupSathi',
     demo: 'https://groupsathi.duckdns.org/',
     demoLabel: 'Live Demo is inaccessible',
+    hideDemo: true,
     badge: '🔴 Not Live',
     badgeColor: 'rgba(67,233,123,0.15)',
     badgeText: '#43e97b',
@@ -66,6 +67,7 @@ const projects = [
     github: 'https://github.com/Amankr0075/FUTURE_FS_02',
     demo: 'https://amankr0075.github.io/FUTURE_FS_02/',
     demoLabel: 'Live Demo',
+    hideDemo: true,
     badge: '🔴 Not Live',
     badgeColor: 'rgba(67,233,123,0.15)',
     badgeText: '#43e97b',
@@ -80,6 +82,7 @@ const projects = [
     github: 'https://github.com/Amankr0075/FUTURE_FS_03',
     demo: 'https://amankr0075.github.io/FUTURE_FS_03/',
     demoLabel: 'Live Demo',
+    hideDemo: true,
     badge: '🔴 Not Live',
     badgeColor: 'rgba(67,233,123,0.15)',
     badgeText: '#43e97b',
@@ -188,16 +191,18 @@ const Projects = () => {
 
                     <div className="project-actions">
                       {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn btn-secondary btn-sm" id={`project-${project.id}-github`} aria-label={`View ${project.name} on GitHub`}><span>🐙</span> GitHub</a>}
-                      <a
-                        href={project.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn btn-primary btn-sm"
-                        id={`project-${project.id}-demo`}
-                        aria-label={`${project.demoLabel} of ${project.name}`}
-                      >
-                        <span>{project.demoLabel.includes('Video') ? '🎬' : project.demoLabel.includes('LinkedIn') ? '💼' : '🚀'}</span> {project.demoLabel}
-                      </a>
+                      {!project.hideDemo && (
+                        <a
+                          href={project.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="btn btn-primary btn-sm"
+                          id={`project-${project.id}-demo`}
+                          aria-label={`${project.demoLabel} of ${project.name}`}
+                        >
+                          <span>{project.demoLabel.includes('Video') ? '🎬' : project.demoLabel.includes('LinkedIn') ? '💼' : '🚀'}</span> {project.demoLabel}
+                        </a>
+                      )}
                     </div>
                   </div>
                 </article>
