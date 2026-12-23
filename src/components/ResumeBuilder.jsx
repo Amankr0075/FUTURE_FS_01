@@ -23,10 +23,10 @@ const experiences = [
   { name: 'Active LeetCode Practitioner', detail: 'Regularly solving DSA problems to strengthen algorithmic thinking and problem-solving skills (leetcode.com/u/amankr0075).' },
 ];
 const skillRows = [
-  ...['Python', 'Java', 'C', 'JavaScript', 'HTML5', 'CSS3'].map(name => ({ name, group: 'Programming Languages' })),
+  ...['Python', 'Java', 'C++', 'C', 'JavaScript', 'HTML5', 'CSS3'].map(name => ({ name, group: 'Programming Languages' })),
   ...['Flask', 'Django', 'React.js', 'REST APIs', 'Node.js (Learning)'].map(name => ({ name, group: 'Frameworks & Libraries' })),
   ...['MongoDB', 'MySQL', 'DBMS'].map(name => ({ name, group: 'Databases' })),
-  ...['Data Structures using C', 'DSA with Java', 'Computer Networks', 'Operating Systems', 'OOP'].map(name => ({ name, group: 'DSA & Core CS' })),
+  ...['Data Structures', 'Algorithms', 'DSA with Java', 'OOP', 'Operating Systems', 'Computer Networks', 'Distributed Systems', 'Problem Solving', 'Software Development', 'Scalability'].map(name => ({ name, group: 'DSA & Core CS' })),
   ...['Git', 'GitHub', 'VS Code', 'Figma', 'Postman'].map(name => ({ name, group: 'Tools & Platforms' })),
 ];
 
@@ -45,7 +45,7 @@ const ResumeBuilder = () => {
         .replace('leetcode.com/u/amankr0075', '<a href="https://leetcode.com/u/amankr0075/">leetcode.com/u/amankr0075</a>');
       return `<li><b>${item.name}</b> - ${linkedDetail}</li>`;
     }).join('');
-    const defaultSkillsMarkup = '<b>Programming Languages:</b> Python, Java, C, JavaScript, HTML5, CSS3<br><b>Frameworks & Libraries:</b> Flask, Django, React.js, REST APIs, Node.js (Learning)<br><b>Databases:</b> MongoDB, MySQL, DBMS<br><b>DSA & Core CS:</b> Data Structures using C, DSA with Java, Computer Networks, Operating Systems, OOP<br><b>Tools & Platforms:</b> Git, GitHub, VS Code, Figma, Postman';
+    const defaultSkillsMarkup = '<b>Programming Languages:</b> Python, Java, C++, C, JavaScript, HTML5, CSS3<br><b>Frameworks & Libraries:</b> Flask, Django, React.js, REST APIs, Node.js (Learning)<br><b>Databases:</b> MongoDB, MySQL, DBMS<br><b>DSA & Core CS:</b> Data Structures, Algorithms, DSA with Java, OOP, Operating Systems, Computer Networks, Distributed Systems, Problem Solving, Software Development, Scalability<br><b>Tools & Platforms:</b> Git, GitHub, VS Code, Figma, Postman';
     const selectedGroups = selected.skills.reduce((groups, index) => {
       const skill = skillRows[index];
       (groups[skill.group] ||= []).push(skill.name);

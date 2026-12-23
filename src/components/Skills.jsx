@@ -13,6 +13,7 @@ const skillGroups = [
     skills: [
       { name: 'Python', level: 85 },
       { name: 'Java', level: 75 },
+      { name: 'C++', level: 75 },
       { name: 'DSA with C', level: 75 },
       { name: 'DSA with Java', level: 80 },
       { name: 'JavaScript', level: 70 },
@@ -38,6 +39,10 @@ const skillGroups = [
       { name: 'Computer Networks', level: 95 },
       { name: 'Operating Systems', level: 80 },
       { name: 'OOP Concepts', level: 85 },
+      { name: 'Algorithms', level: 80 },
+      { name: 'Distributed Systems', level: 70 },
+      { name: 'Software Development', level: 85 },
+      { name: 'Scalability', level: 70 },
     ],
   },
   {
