@@ -13,7 +13,6 @@ const skillGroups = [
     skills: [
       { name: 'Python', level: 85 },
       { name: 'Java', level: 75 },
-      { name: 'C++', level: 75 },
       { name: 'DSA with C', level: 75 },
       { name: 'DSA with Java', level: 80 },
       { name: 'JavaScript', level: 70 },
