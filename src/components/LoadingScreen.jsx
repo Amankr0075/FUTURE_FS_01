@@ -24,10 +24,10 @@ const LoadingScreen = ({ loading }) => {
             clearInterval(interval);
             return 100;
           }
-          return prev + Math.floor(Math.random() * 8) + 2; 
+          return prev + Math.floor(Math.random() * 12) + 10;
         });
-      }, 80);
-      
+      }, 40);
+
       return () => clearInterval(interval);
     }
   }, [loading]);
@@ -44,12 +44,12 @@ const LoadingScreen = ({ loading }) => {
         <motion.div
           className="premium-loading-screen"
           initial={{ opacity: 1 }}
-          exit={{ 
-            opacity: 0, 
+          exit={{
+            opacity: 0,
             scale: 1.1,
             filter: "blur(20px)"
           }}
-          transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           style={{
             position: 'fixed',
             inset: 0,
@@ -72,8 +72,8 @@ const LoadingScreen = ({ loading }) => {
             opacity: 0.8
           }}>
             {/* Top Right Blob */}
-            <motion.div 
-              animate={{ 
+            <motion.div
+              animate={{
                 x: [0, -30, 0],
                 y: [0, 20, 0],
                 scale: [1, 1.05, 1],
@@ -89,11 +89,11 @@ const LoadingScreen = ({ loading }) => {
                 filter: 'blur(70px)',
                 borderRadius: '50%',
                 willChange: 'transform'
-              }} 
+              }}
             />
             {/* Bottom Left Blob */}
-            <motion.div 
-              animate={{ 
+            <motion.div
+              animate={{
                 x: [0, 30, 0],
                 y: [0, -20, 0],
                 scale: [1, 1.1, 1],
@@ -109,11 +109,11 @@ const LoadingScreen = ({ loading }) => {
                 filter: 'blur(70px)',
                 borderRadius: '50%',
                 willChange: 'transform'
-              }} 
+              }}
             />
             {/* Center Core Glow */}
-            <motion.div 
-              animate={{ 
+            <motion.div
+              animate={{
                 scale: [1, 1.05, 1],
                 opacity: [0.5, 0.7, 0.5]
               }}
@@ -128,7 +128,7 @@ const LoadingScreen = ({ loading }) => {
                 filter: 'blur(80px)',
                 borderRadius: '50%',
                 willChange: 'transform, opacity'
-              }} 
+              }}
             />
             {/* Cinematic Noise Overlay */}
             <div style={{

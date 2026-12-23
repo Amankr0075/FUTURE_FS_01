@@ -10,22 +10,15 @@ import Certifications from './components/Certifications';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
-import LoadingScreen from './components/LoadingScreen';
+import SceneBackground from './components/SceneBackground';
+import ResumeBuilder from './components/ResumeBuilder';
 
 function App() {
   const [theme, setTheme] = useState('dark');
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
   }, [theme]);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setLoading(false);
-    }, 2200);
-    return () => clearTimeout(timer);
-  }, []);
 
   useEffect(() => {
     // Intersection Observer for scroll reveal
@@ -44,7 +37,7 @@ function App() {
     elements.forEach((el) => observer.observe(el));
 
     return () => observer.disconnect();
-  }, [loading]);
+  }, []);
 
   const toggleTheme = () => {
     setTheme(prev => prev === 'dark' ? 'light' : 'dark');
@@ -59,25 +52,22 @@ function App() {
         <div className="aurora-blob blob-3" />
         <div className="aurora-noise" />
       </div>
+      <SceneBackground />
+      <ResumeBuilder />
 
-      <LoadingScreen loading={loading} />
-      {!loading && (
-        <>
-          <Navbar theme={theme} toggleTheme={toggleTheme} />
-          <main>
-            <Hero />
-            <About />
-            <Skills />
-            <Projects />
-            <Education />
-            <Resume />
-            <Certifications />
-            <Contact />
-          </main>
-          <Footer />
-          <ScrollToTop />
-        </>
-      )}
+      <Navbar theme={theme} toggleTheme={toggleTheme} />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Education />
+        <Resume />
+        <Certifications />
+        <Contact />
+      </main>
+      <Footer />
+      <ScrollToTop />
     </>
   );
 }

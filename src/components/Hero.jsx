@@ -200,7 +200,7 @@ const Hero = () => {
               <GlowButton primary onClick={() => scrollTo('projects')}>
                 View My Work
               </GlowButton>
-              <GlowButton href={`${import.meta.env.BASE_URL}resume.html`}>
+              <GlowButton onClick={() => window.dispatchEvent(new Event('open-resume-builder'))}>
                 Download Resume
               </GlowButton>
             </motion.div>

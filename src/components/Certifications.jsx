@@ -111,18 +111,22 @@ const Certifications = () => {
           </div>
         </Reveal>
 
-        <div className="certs-grid">
+        <div className="certs-grid credential-ledger">
           {certifications.map((cert, i) => {
             const ic = issuerColors[cert.badge] || issuerColors.NPTEL;
             return (
               <Reveal key={cert.id} delay={i * 0.1}>
                 <TiltCard>
                   <div
-                    className="cert-card glass-card"
+                    className="cert-card glass-card credential-record"
                     style={{ height: '100%' }}
                     role="article"
                     aria-label={`Certification: ${cert.name}`}
                   >
+                  <div className="credential-record-head">
+                    <span>VERIFIED / {String(cert.id).padStart(2, '0')}</span>
+                    <span className="credential-record-mark">AK</span>
+                  </div>
                   {/* Colored top stripe */}
                   <div style={{
                     position: 'absolute',

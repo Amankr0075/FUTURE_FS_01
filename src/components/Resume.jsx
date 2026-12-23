@@ -72,14 +72,15 @@ const Resume = () => {
               ))}
             </div>
 
-            <a
-              href={`${import.meta.env.BASE_URL}resume.html`} target="_blank" rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new Event('open-resume-builder'))}
               className="resume-download-btn"
               id="resume-download-main"
               aria-label="Download Aman Kumar's resume"
             >
               <span>⬇️</span> Resume
-            </a>
+            </button>
           </div>
 
           {/* Right: Highlights */}
