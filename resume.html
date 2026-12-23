@@ -13,6 +13,7 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
+      font-family: 'Times New Roman', Times, serif !important;
     }
 
     @import url('https://fonts.googleapis.com/css2?family=Times+New+Roman&display=swap');
@@ -64,6 +65,14 @@
 
     .print-btn:hover {
       background: #8b85ff;
+    }
+
+    body.read-only-view .print-bar {
+      display: none;
+    }
+
+    body.read-only-view .page {
+      margin-top: 32px;
     }
 
     /* ─── PAGE ─── */
@@ -299,7 +308,7 @@
 
       @page {
         size: A4;
-        margin: 8mm 10mm;
+        margin: 0;
       }
     }
   </style>
@@ -513,7 +522,8 @@
             Dec 2025</span></li>
         <li>Computer Networks and Internet Protocol &nbsp;<span>— NPTEL · IIT Kharagpur (Swayam), Jan–Apr 2026</span>
         </li>
-        <li>AWS Academy Graduate - Cloud Foundations &nbsp;<span>— AWS Academy · Amazon Web Services, Jul 2026</span></li>
+        <li>AWS Academy Graduate - Cloud Foundations &nbsp;<span>— AWS Academy · Amazon Web Services, Jul 2026</span>
+        </li>
       </ul>
     </div>
 
@@ -558,5 +568,11 @@
   </div><!-- /page -->
 
 </body>
+
+<script>
+  if (new URLSearchParams(window.location.search).get('view') === '1') {
+    document.body.classList.add('read-only-view');
+  }
+</script>
 
 </html>
