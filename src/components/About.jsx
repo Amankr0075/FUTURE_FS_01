@@ -121,7 +121,7 @@ const About = () => {
                 </MagneticButton>
                 <MagneticButton>
                   <a
-                    href={`${import.meta.env.BASE_URL}resume.html`}
+                    href={`${import.meta.env.BASE_URL}resume.html?view=1`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn btn-secondary"

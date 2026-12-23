@@ -2756,6 +2756,7 @@ main > .section { content-visibility: auto; contain-intrinsic-size: auto 860px; 
 .footer-links { gap: 12px; }
 .footer-link { padding: 0; font-family: var(--font-mono); font-size: .78rem; }
 .footer-bottom { margin: 0 28px; padding: 17px 0 0; }
+.visitor-stats { display: flex; align-items: center; gap: 9px; color: #8eabb9; font: .7rem var(--font-mono); letter-spacing: .02em; }.visitor-stats b { color: #8cecff; }.visitor-stats i { width: 3px; height: 3px; border-radius: 50%; background: #2dd4bf; box-shadow: 0 0 8px #2dd4bf; }
 .footer::before, .footer::after { display: none; }
 [data-theme="light"] .footer .container { background: linear-gradient(145deg, #f9fdff, #e6f4f8); border-color: rgba(14,116,144,.17); }
 [data-theme="light"] .footer .container::before { background: rgba(56,189,248,.06); border-bottom-color: rgba(14,116,144,.12); color: #087ea4; }
@@ -2793,3 +2794,17 @@ main > .section { content-visibility: auto; contain-intrinsic-size: auto 860px; 
 .resume-builder-download { position: relative; overflow: hidden; padding: 15px 18px; border-radius: 10px; color: #052535; font-size: .93rem; letter-spacing: .02em; background: linear-gradient(100deg,#8cecff,#2dd4bf); box-shadow: 0 13px 28px rgba(45,212,191,.15); transition: transform .2s ease, box-shadow .2s ease; }.resume-builder-download::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg,transparent 35%,rgba(255,255,255,.48) 50%,transparent 65%); transform: translateX(-120%); transition: transform .55s ease; }.resume-builder-download:hover { transform: translateY(-2px); box-shadow: 0 18px 34px rgba(45,212,191,.25); }.resume-builder-download:hover::after { transform: translateX(120%); }
 [data-theme="light"] .resume-builder { background: linear-gradient(135deg,#fcfeff,#e8f5f8); border-color: rgba(14,116,144,.22); }.data-theme .resume-builder > p { color: #456477; }[data-theme="light"] .resume-builder h2 { color: #0b2d3c; }[data-theme="light"] .resume-builder fieldset { background: rgba(255,255,255,.65); border-color: rgba(14,116,144,.14); }[data-theme="light"] .resume-option { color: #426174; }
 @media (max-width: 700px) { .resume-builder { padding: 33px 17px 20px; border-radius: 17px; }.resume-builder::before { padding: 10px 17px; border-radius: 17px 17px 0 0; }.resume-builder > .section-tag { margin-top: 13px; }.resume-builder-close { top: 21px; right: 15px; }.resume-builder-columns { gap: 10px; } }
+
+/* Resume Studio refinement: compact, scannable selection controls. */
+.resume-builder-columns { align-items: start; }
+.resume-builder fieldset { min-height: 100%; }
+.resume-builder fieldset:nth-child(4) { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px 8px; padding: 17px 15px 14px; }
+.resume-builder fieldset:nth-child(4) legend { grid-column: 1 / -1; }
+.resume-builder fieldset:nth-child(4)::after { content: 'Choose individual technologies'; position: absolute; top: 18px; right: 16px; color: #78a9ba; font: .61rem var(--font-mono); letter-spacing: .06em; }
+.resume-builder fieldset:nth-child(4) .resume-option { min-height: 34px; margin: 0; padding: 6px 8px; font-size: .73rem; }
+.resume-builder fieldset:nth-child(4) .resume-option:has(input:checked) { box-shadow: inset 0 0 0 1px rgba(45,212,191,.09); }
+.resume-builder-download { display: flex; align-items: center; justify-content: center; gap: 9px; }
+.resume-builder-download::before { content: '↓'; position: relative; z-index: 1; font-size: 1.15rem; }.resume-builder-download { isolation: isolate; }.resume-builder-download::after { z-index: -1; }
+[data-theme="light"] .resume-builder fieldset:nth-child(4)::after { color: #527081; }
+@media (max-width: 850px) { .resume-builder fieldset:nth-child(4) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .resume-builder fieldset:nth-child(4) { grid-template-columns: repeat(2, minmax(0, 1fr)); }.resume-builder fieldset:nth-child(4)::after { display: none; }.resume-builder fieldset:nth-child(4) .resume-option { font-size: .7rem; } }

@@ -1,3 +1,5 @@
+import VisitorStats from './VisitorStats';
+
 const Footer = () => {
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
@@ -96,6 +98,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="footer-bottom">
+          <VisitorStats />
           <p className="footer-copyright">
             © 2026 <span>Aman Kumar</span>. All Rights Reserved.
           </p>

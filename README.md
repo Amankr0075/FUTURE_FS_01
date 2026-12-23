@@ -1,152 +1,64 @@
-# Aman Kumar - Professional Portfolio Website
+# Aman Kumar Portfolio
 
-## Overview
+A responsive, animated portfolio for Aman Kumar, a B.Tech Computer Science Engineering student and Full Stack Web Developer. The site presents projects, skills, education, certifications, contact details, and a targeted one-page resume generator.
 
-This is my personal professional portfolio website developed as part of the Future Interns Full Stack Web Development Internship (Task 1).
+Live site: https://amankr0075.github.io/FUTURE_FS_01/
 
-The website showcases my skills, projects, education, resume, and contact information in a modern and responsive interface. It serves as a digital portfolio for recruiters, hiring managers, and potential clients.
+## Highlights
 
-## Features
+- Modern dark and light themes with an interactive particle scene and reduced-motion support.
+- Responsive About, Skills, Projects, Education, Certifications, Resume, and Contact sections.
+- Interactive project cards, academic record, certification ledger, and professional footer.
+- EmailJS contact form with validation.
+- Shared portfolio-view and resume-download counters in the footer.
 
-* Responsive design for desktop, tablet, and mobile devices
-* Modern UI with smooth animations
-* About Me section
-* Skills showcase
-* Projects portfolio
-* Resume download/view functionality
-* Contact form with EmailJS integration
-* Social media and professional profile links
-* GitHub Pages deployment
+## Resume Builder
+
+The Download Resume action opens a Resume Studio where visitors can choose content for a compact, print-ready A4 resume:
+
+- Projects with pointwise descriptions based on the reference resume.
+- Certifications automatically ordered newest first.
+- Achievements and experience entries.
+- Individual technical skills grouped under Programming Languages, Frameworks & Libraries, Databases, DSA & Core CS, and Tools & Platforms.
+
+If no skills are selected, the generator uses the default Technical Skills format from `public/resume.html`. The generated resume uses Times New Roman and the supplied reference layout. View Resume opens a read-only version without the download bar.
 
 ## Tech Stack
 
-### Frontend
+- React 19 and Vite
+- CSS3 and Framer Motion
+- EmailJS
+- CountAPI-compatible shared counters
+- GitHub Pages
 
-* React.js
-* Vite
-* HTML5
-* CSS3
-* JavaScript (ES6+)
-
-### Libraries
-
-* Framer Motion
-* React Icons
-* React Router DOM
-* EmailJS
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Figma
-
-## Projects Featured
-
-### GroupSathi
-
-A collaborative group management platform that helps users create and manage groups, schedule activities, and improve team communication.
-
-### E-Commerce Website
-
-A full-stack e-commerce platform built using Flask and MongoDB with product browsing, authentication, cart, and order management features.
-
-## Setup Instructions
-
-### Clone Repository
+## Run Locally
 
 ```bash
 git clone https://github.com/Amankr0075/FUTURE_FS_01.git
 cd FUTURE_FS_01
-```
-
-### Install Dependencies
-
-```bash
 npm install
-```
-
-### Run Development Server
-
-```bash
 npm run dev
 ```
 
-The application will run on:
+The development server is available at `http://localhost:3000`.
 
-```text
-http://localhost:3000
-```
-
-### Build for Production
+## Production and Deployment
 
 ```bash
 npm run build
-```
-
-### Preview Production Build
-
-```bash
 npm run preview
-```
-
-## Deployment Steps
-
-### GitHub Pages Deployment
-
-1. Update Vite configuration:
-
-```js
-base: '/FUTURE_FS_01/'
-```
-
-2. Update package.json:
-
-```json
-"homepage": "https://amankr0075.github.io/FUTURE_FS_01"
-```
-
-3. Install GitHub Pages:
-
-```bash
-npm install gh-pages --save-dev
-```
-
-4. Deploy:
-
-```bash
 npm run deploy
 ```
 
-5. Configure GitHub Pages:
-
-   * Repository Settings → Pages
-   * Source: Deploy from a branch
-   * Branch: gh-pages
-   * Folder: /(root)
-
-6. Access the live website:
-
-```text
-https://amankr0075.github.io/FUTURE_FS_01/
-```
+`npm run deploy` builds the project and publishes `dist` to the `gh-pages` branch.
 
 ## Contact
 
-Aman Kumar
-
-Email: [amankumar3432k@gmail.com](mailto:amankumar3432k@gmail.com)
-
-LinkedIn:
-https://www.linkedin.com/in/amanxelon
-
-GitHub:
-https://github.com/Amankr0075
-
-Portfolio:
-https://amankr0075.github.io/FUTURE_FS_01/
+- Email: [amankumar3432k@gmail.com](mailto:amankumar3432k@gmail.com)
+- LinkedIn: https://www.linkedin.com/in/amanxelon
+- GitHub: https://github.com/Amankr0075
+- LeetCode: https://leetcode.com/u/amankr0075/
 
 ## License
 
-This project is developed for educational, professional, and portfolio purposes.
+For educational, professional, and portfolio purposes.
